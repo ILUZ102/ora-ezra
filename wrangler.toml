@@ -1,0 +1,12 @@
+name = "ora-ezra"
+main = "ora-cloudflare-site/_worker.js"
+compatibility_date = "2026-12-28"
+
+[assets]
+directory = "ora-cloudflare-site"
+binding = "ASSETS"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ora-db"
+database_id = "2d11c065-48d3-4918-8138-9583b6c5949a"
